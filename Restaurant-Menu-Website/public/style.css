@@ -1,0 +1,59 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; background: #fffaf5; color: #33231e; line-height: 1.6; }
+button, input, select { font: inherit; }
+button { cursor: pointer; border: 0; }
+.site-header { background: #30150f; color: white; padding: 16px 5%; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.logo { color: #ffbd70; font-size: 25px; font-weight: 800; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; }
+nav a { color: white; text-decoration: none; font-weight: 600; }
+nav a:hover { color: #ffbd70; }
+.cart-button, .category-button, .food-info button, .food-form button, .admin-actions button { background: #df5928; color: white; padding: 10px 16px; border-radius: 6px; }
+.cart-button { background: #f39a3d; }
+.hero { min-height: 470px; padding: 40px 7%; display: grid; place-items: center; text-align: center; color: white; background: linear-gradient(#0009,#0009), url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600") center/cover; }
+.hero-content h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.12; margin: 15px 0; }
+.hero-content > p:not(.eyebrow) { margin-bottom: 28px; font-size: 18px; }
+.eyebrow { color: #d65a2c; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+.hero .eyebrow { color: #ffc17b; }
+.primary-link { display: inline-block; background: #df5928; color: white; padding: 12px 22px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+.section { padding: 58px 7%; text-align: center; }
+.section h2 { color: #913b20; font-size: 30px; margin: 8px 0 12px; }
+.about > p:last-child { max-width: 760px; margin: auto; }
+.section-intro { color: #75645d; }
+.search-label { display: block; margin-top: 24px; font-weight: 700; }
+#search { width: min(100%, 460px); padding: 13px 15px; margin: 8px 0 24px; border: 1px solid #d7c9c1; border-radius: 7px; }
+.categories { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+.category-button { background: #eadbd2; color: #603322; }
+.category-button.active, .category-button:hover { background: #df5928; color: white; }
+.food-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; text-align: left; }
+.food-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 18px #43201417; transition: transform .2s; }
+.food-card:hover { transform: translateY(-5px); }
+.food-card img { width: 100%; height: 190px; object-fit: cover; display: block; }
+.food-info { padding: 18px; }
+.food-info h3 { color: #482116; margin: 8px 0; }
+.food-info p { color: #75645d; margin-bottom: 10px; }
+.food-info .offer { color: #bd421e; font-weight: 700; min-height: 24px; }
+.food-info h4 { color: #df5928; font-size: 20px; margin: 10px 0 14px; }
+.offers { background: #ffead7; }
+.offers h3 { color: #c34b20; font-size: 25px; margin: 14px 0; }
+.food-form { width: min(100%, 540px); margin: 25px auto 40px; padding: 25px; display: grid; gap: 9px; text-align: left; background: white; border-radius: 12px; box-shadow: 0 5px 18px #43201417; }
+.food-form input, .food-form select { width: 100%; padding: 12px; border: 1px solid #d7c9c1; border-radius: 6px; margin-bottom: 7px; }
+.form-actions { display: flex; gap: 10px; }
+.secondary-button { background: #75645d !important; }
+#form-message { color: #267044; font-weight: 700; }
+.manage-title { margin: 20px 0; }
+.admin-list { max-width: 760px; margin: auto; display: grid; gap: 12px; }
+.admin-item { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 16px; background: white; border-radius: 8px; box-shadow: 0 3px 12px #43201412; text-align: left; }
+.admin-item p { color: #75645d; }
+.admin-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.admin-actions .edit-btn { background: #2775a5; }
+.admin-actions .delete-btn { background: #b83232; }
+.admin-note { margin: 22px auto 0; max-width: 700px; color: #8a6252; font-size: 13px; }
+.contact p { margin: 8px; }
+footer { padding: 20px; background: #30150f; color: white; text-align: center; }
+@media (max-width: 720px) {
+  .site-header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero { min-height: 390px; }
+  .admin-item { align-items: flex-start; flex-direction: column; }
+}

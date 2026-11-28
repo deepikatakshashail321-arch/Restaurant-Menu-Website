@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore delicious food, menu prices and special offers at Foodie's Restaurant.">
+  <title>Foodie's Restaurant | Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">🍽️ Foodie's</a>
+    <nav>
+      <a href="#home">Home</a><a href="#menu">Menu</a>
+      <a href="#offers">Offers</a><a href="#admin">Admin</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cart-button">🛒 Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO FOODIE'S RESTAURANT</p>
+        <h1>Delicious Food,<br>Happy Moments!</h1>
+        <p>Fresh ingredients, delicious recipes and amazing taste.</p>
+        <a class="primary-link" href="#menu">Explore Menu</a>
+      </div>
+    </section>
+
+    <section class="about section">
+      <p class="eyebrow">GOOD FOOD, GOOD MOOD</p>
+      <h2>About Our Restaurant</h2>
+      <p>We serve delicious food prepared with fresh ingredients and served with love. Explore our menu and find your favourite dish.</p>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <p class="eyebrow">MADE WITH LOVE</p>
+      <h2>Our Delicious Menu</h2>
+      <p class="section-intro">Explore our tasty food collections.</p>
+      <label class="search-label" for="search">Search menu</label>
+      <input type="search" id="search" placeholder="Search your favourite food...">
+      <div class="categories" aria-label="Food categories">
+        <button class="category-button active" data-category="All">All</button>
+        <button class="category-button" data-category="Starters">Starters</button>
+        <button class="category-button" data-category="Main Course">Main Course</button>
+        <button class="category-button" data-category="Desserts">Desserts</button>
+        <button class="category-button" data-category="Drinks">Drinks</button>
+      </div>
+      <div class="food-container" id="food-container" aria-live="polite">
+        <p>Loading menu...</p>
+      </div>
+    </section>
+
+    <section class="offers section" id="offers">
+      <p class="eyebrow">DON'T MISS OUT</p>
+      <h2>🎉 Special Offers</h2>
+      <h3>Enjoy up to 20% OFF!</h3>
+      <p>Check the menu for special offers on selected food items.</p>
+    </section>
+
+    <section class="admin-section section" id="admin">
+      <p class="eyebrow">MENU MANAGEMENT</p>
+      <h2>Admin – Manage Food Items</h2>
+      <p class="section-intro">Add a new item or edit and delete existing menu items.</p>
+      <form id="food-form" class="food-form">
+        <input type="hidden" id="edit-id">
+        <label for="name">Food name</label>
+        <input type="text" id="name" placeholder="e.g. Paneer Burger" required maxlength="80">
+        <label for="category">Category</label>
+        <select id="category" required>
+          <option value="">Select category</option>
+          <option>Starters</option><option>Main Course</option>
+          <option>Desserts</option><option>Drinks</option>
+        </select>
+        <label for="description">Description</label>
+        <input type="text" id="description" placeholder="Short food description" maxlength="200">
+        <label for="price">Price (₹)</label>
+        <input type="number" id="price" placeholder="Enter price" min="0" step="0.01" required>
+        <label for="image">Image URL (optional)</label>
+        <input type="url" id="image" placeholder="https://example.com/food.jpg">
+        <label for="offer">Special offer (optional)</label>
+        <input type="text" id="offer" placeholder="e.g. 10% OFF" maxlength="40">
+        <div class="form-actions">
+          <button type="submit" id="submit-btn">Add Food Item</button>
+          <button type="button" id="cancel-edit" class="secondary-button" hidden>Cancel</button>
+        </div>
+        <p id="form-message" role="status"></p>
+      </form>
+      <h3 class="manage-title">Existing Food Items</h3>
+      <div id="admin-list" class="admin-list"></div>
+      <p class="admin-note">Demo note: this admin section is not password-protected. Add authentication before publishing the site online.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+      <h2>Contact Us</h2>
+      <p>📍 Chennai, Tamil Nadu</p>
+      <p>📞 +91 9876543210</p>
+      <p>✉️ foodies@example.com</p>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Foodie's Restaurant. All Rights Reserved.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

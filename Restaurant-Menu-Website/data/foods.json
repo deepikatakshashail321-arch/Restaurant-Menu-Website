@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Veg Burger",
+    "category": "Starters",
+    "description": "Delicious vegetable burger with cheese",
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700",
+    "offer": "10% OFF"
+  },
+  {
+    "id": 2,
+    "name": "Pizza",
+    "category": "Main Course",
+    "description": "Hot and cheesy Italian pizza",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700",
+    "offer": "20% OFF"
+  },
+  {
+    "id": 3,
+    "name": "White Sauce Pasta",
+    "category": "Main Course",
+    "description": "Creamy Italian pasta",
+    "price": 180,
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700",
+    "offer": "Special"
+  },
+  {
+    "id": 4,
+    "name": "Chocolate Cake",
+    "category": "Desserts",
+    "description": "Fresh chocolate cake",
+    "price": 100,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700",
+    "offer": ""
+  },
+  {
+    "id": 5,
+    "name": "Fresh Juice",
+    "category": "Drinks",
+    "description": "Fresh fruit juice",
+    "price": 80,
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700",
+    "offer": ""
+  },
+  {
+    "id": 6,
+    "name": "French Fries",
+    "category": "Starters",
+    "description": "Crispy golden french fries",
+    "price": 90,
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700",
+    "offer": ""
+  }
+]
