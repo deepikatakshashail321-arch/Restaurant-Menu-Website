@@ -33,7 +33,7 @@
     "description": "Fresh chocolate cake",
     "price": 100,
     "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700",
-    "offer": ""
+    "offer": "10% OFF"
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "description": "Fresh fruit juice",
     "price": 80,
     "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700",
-    "offer": ""
+    "offer": "15% OFF"
   },
   {
     "id": 6,
@@ -51,6 +51,111 @@
     "description": "Crispy golden french fries",
     "price": 90,
     "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700",
-    "offer": ""
-  }
+    "offer": "20% OFF"
+  },
+  {
+    "id":7,
+    "name":"mutton biryani",
+    "category": "Main Course",
+    "description": "Spicy mutton biryani with rice",
+    "price": 200,
+    "image": "https://www.cubesnjuliennes.com/wp-content/uploads/2020/06/Mutton-Biryani-Recipe.jpg",
+    "offer": "15% OFF"
+  },
+  {
+    "id":8,
+    "name":"pomogrante juice",
+    "category": "Drinks",
+    "description": "Refreshing pomegranate juice",
+    "price": 90,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJRTGS7bpEk9ONTFFtn5_LOjFVbUmHZI1x4SnHh-vjEYbpLL80_rhOoJsp&s=10",
+    "offer": "10% OFF"
+  },
+  {"id":9,
+"name":"ice cream",
+"category": "Desserts",
+"description": "Creamy chocolate ice cream",
+"price": 60,
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQ0MdjE16vU3W6vOf55GuuIPx-zoY0saY93hTMTL0OQ&s=10",
+"offer": "5% OFF"
+},
+{
+  "id": 10,
+  "name": "Chicken 65",
+  "category": "Starters",
+  "description": "Spicy deep-fried chicken dish",
+  "price": 50,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ffpHshqzWyH-bY6vRSXvZ8y9asYnl_Z7a83xa53bFSPWM73Qx48S8uCf&s=10",
+  "offer": "10% OFF"
+},
+{
+  "id": 11,
+  "name": "mini tiffin",
+  "category": "Starters",
+  "description": "Small portions of various dishes",
+  "price": 50,
+  "image": "https://i0.wp.com/chitrasfoodbook.com/wp-content/uploads/2016/07/mini-tiffin-recipes-ideas.jpg?resize=550%2C557&ssl=1",
+  "offer": "10% OFF"
+},
+{
+  "id": 12,
+  "name": "Chicken Noodles",
+  "category": "Main Course",
+  "description": "Spicy chicken noodles",
+  "price": 150,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZPM2C5TbgBiK3qhK6w6oUCnsjSmEOJXfT4aBu7ZbpGpBm_jaNrFo-jm0&s=10",
+  "offer": "15% OFF"
+},
+{
+  "id": 13,
+  "name": "Chicken Fried Rice",
+  "category": "Main Course",
+  "description": "Spicy chicken fried rice",
+  "price": 200,
+  "image": "https://i.pinimg.com/736x/a6/85/22/a685221788812d88db41bb1a07c3b26a.jpg",
+  "offer": "20% OFF"
+},
+{
+  "id": 14,
+  "name": "Chicken Biryani",
+  "category": "Main Course",
+  "description": "Spicy chicken biryani with rice",
+  "price": 250,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxMJi-4-EgUvbFQPvRelb89teLKzy0G4qtW3yzOFSc8gMLN1COyGyZ6Yp6&s=10",
+  "offer": "15% OFF"
+},
+{
+  "id": 15,
+  "name": "Chicken Shawarma",
+  "category": "Main Course",
+  "description": "Spicy chicken shawarma wrap",
+  "price": 150,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ffpHshqzWyH-bY6vRSXvZ8y9asYnl_Z7a83xa53bFSPWM73Qx48S8uCf&s=10",
+  "offer": "10% OFF"
+},
+{
+  "id": 16,
+  "name": "Chicken Parotta with Chicken Gravy",
+  "category": "Starters",
+  "description": "Spicy chicken parotta with gravy",
+  "price": 200,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMcp5DzfqfuAz_Ux9REyUsMv813ZiDCOSGMlcWKOfLrxXYVjlMbUFs2DP3&s=10",
+  "offer": "15% OFF"
+},{
+  "id": 17,
+  "name": "Butter Naan with Paneer Butter Masala",
+  "category": "Starters",
+  "description": "Spicy butter naan with paneer butter masala",
+  "price": 100,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv3dUuXoLNN8ILZp6gNYj3aRSz947ehc9Sd6zBHuWIKAB6RDrp2wWm4-0&s=10",
+  "offer": "10% OFF"
+},
+{
+  "id": 18,
+  "name": "rose milk",
+  "category": "Drinks",
+  "description": "Refreshing rose milk",
+  "price": 150,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-iKHjBFumfC1FSU7JpQ63yX63-Cv6cnnylF-zuo6pUg&s=10"
+}
 ]
